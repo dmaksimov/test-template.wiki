@@ -4,6 +4,20 @@ Ad convallis praesent ultrices est tortor justo blandit quisque natoque pellente
 <div>
   <p>this is the html</p>
 </div>
+
+<style>
+.something {
+  background-color: #eee;
+}
+</style>
+
+<script>
+  alert('hello')
+
+  let object = {
+    'foo': 'bar',
+  }
+</script>
 ```
 
 ```php
@@ -29,5 +43,20 @@ let object = {
 ```blade
 @foreach ($items as $item)
   {{ $item->test }}
+  <h3><a href="something">test</a></h3>
 @endforeach
+
+<style>
+.something {
+  background-color: #eee;
+}
+</style>
+
+<script>
+  alert('hello')
+
+  let object = {
+    'foo': 'bar',
+  }
+</script>
 ```
