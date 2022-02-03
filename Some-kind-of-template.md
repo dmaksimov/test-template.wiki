@@ -25,3 +25,9 @@ let object = {
   }
 }
 ```
+
+```blade
+@foreach ($items as $item)
+  {{ $item->test }}
+@endforeach
+```
